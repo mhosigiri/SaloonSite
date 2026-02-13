@@ -1,0 +1,142 @@
+/* ==========================================================================
+   PriceList — Category overview grid
+   ========================================================================== */
+
+.section {
+  padding: var(--section-padding-y) var(--section-padding-x);
+  background: var(--section-bg);
+  max-width: var(--brand-grid-max-width);
+  margin: 0 auto;
+}
+
+/* Header — left-aligned, not centered */
+.header {
+  max-width: 36rem;
+  margin-bottom: var(--alias-spacing-content-gap);
+}
+
+.eyebrow {
+  font-family: var(--alias-font-family-body);
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-icon-default);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: var(--alias-spacing-icon-gap);
+}
+
+.heading {
+  font-family: var(--price-list-heading-font-family);
+  font-weight: var(--price-list-heading-font-weight);
+  font-size: var(--price-list-heading-font-size);
+  line-height: var(--price-list-heading-line-height);
+  color: var(--price-list-heading-color);
+  margin-bottom: var(--alias-spacing-icon-gap);
+}
+
+.intro {
+  font-family: var(--alias-typography-body-family);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-text-secondary);
+  line-height: var(--alias-typography-body-line-height);
+}
+
+/* -----------------------------------------------------------------------
+   Grid — 2-col max on desktop, 1-col mobile
+   ----------------------------------------------------------------------- */
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--alias-spacing-card-gap);
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* -----------------------------------------------------------------------
+   Card
+   No border-radius, no heavy shadow — separation through spacing only.
+   ----------------------------------------------------------------------- */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  text-decoration: none;
+  color: inherit;
+  background: var(--alias-color-bg-primary);
+  border: 1px solid transparent;
+  transition: transform 250ms ease-in-out, border-color 250ms ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  border-color: var(--alias-color-border-default);
+  text-decoration: none;
+}
+
+/* Card image — consistent 3:2 aspect */
+.cardImage {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+}
+
+.cardImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card body */
+.cardBody {
+  padding: var(--alias-spacing-text-gap);
+  display: flex;
+  flex-direction: column;
+  gap: var(--alias-spacing-icon-gap);
+  flex: 1;
+}
+
+.cardTitle {
+  font-family: var(--alias-typography-h3-family);
+  font-weight: var(--alias-typography-h3-weight);
+  font-size: 1.375rem;
+  color: var(--alias-color-text-accent);
+  line-height: var(--alias-typography-h3-line-height);
+}
+
+.cardDesc {
+  font-family: var(--alias-typography-body-family);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-text-secondary);
+  line-height: var(--alias-typography-body-line-height);
+}
+
+/* Footer: price left, CTA right */
+.cardFooter {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: var(--alias-spacing-icon-gap);
+  border-top: 1px solid var(--alias-color-border-default);
+}
+
+.cardPrice {
+  font-family: var(--alias-typography-h3-family);
+  font-weight: var(--alias-typography-h3-weight);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-text-accent);
+}
+
+.cardCta {
+  font-family: var(--alias-font-family-body);
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: 0.875rem;
+  color: var(--alias-color-text-accent);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}

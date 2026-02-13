@@ -1,0 +1,260 @@
+/* ==========================================================================
+   TreatmentPage — shared layout for Hair / Facials / Waxing
+   ========================================================================== */
+
+.page {
+  background: var(--alias-color-bg-primary);
+}
+
+/* -----------------------------------------------------------------------
+   Hero — asymmetric split: text left, image right
+   ----------------------------------------------------------------------- */
+
+.hero {
+  display: grid;
+  grid-template-columns: 1fr;
+  max-width: var(--brand-grid-max-width);
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .hero {
+    grid-template-columns: 1fr 1fr;
+    min-height: 28rem;
+  }
+}
+
+/* Left content */
+.heroContent {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: var(--alias-spacing-section-y) var(--alias-spacing-section-x);
+  gap: var(--alias-spacing-element-gap);
+}
+
+.breadcrumb {
+  font-family: var(--alias-font-family-body);
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: 0.8125rem;
+  color: var(--alias-color-icon-default);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  text-decoration: none;
+}
+
+.breadcrumb:hover {
+  text-decoration: underline;
+}
+
+.heroTitle {
+  font-family: var(--alias-typography-h1-family);
+  font-weight: var(--alias-typography-h1-weight);
+  font-size: clamp(2.25rem, 4vw, var(--alias-typography-h1-size));
+  line-height: var(--alias-typography-h1-line-height);
+  color: var(--alias-color-text-accent);
+}
+
+.heroDesc {
+  font-family: var(--alias-typography-body-family);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-text-secondary);
+  line-height: var(--alias-typography-body-line-height);
+  max-width: 28rem;
+}
+
+.heroMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--alias-spacing-icon-gap);
+  font-family: var(--alias-font-family-body);
+  font-size: 0.875rem;
+  color: var(--alias-color-text-secondary);
+  margin-top: var(--alias-spacing-icon-gap);
+}
+
+.metaDot {
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: var(--alias-color-border-default);
+}
+
+/* Right image — flush, no radius */
+.heroImage {
+  overflow: hidden;
+}
+
+.heroImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  min-height: 16rem;
+}
+
+@media (min-width: 768px) {
+  .heroImage img {
+    min-height: 28rem;
+  }
+}
+
+/* -----------------------------------------------------------------------
+   Treatments section
+   ----------------------------------------------------------------------- */
+
+.treatments {
+  max-width: var(--brand-grid-max-width);
+  margin: 0 auto;
+  padding: var(--alias-spacing-section-y) var(--alias-spacing-section-x);
+}
+
+.treatmentsHeader {
+  margin-bottom: var(--alias-spacing-content-gap);
+  border-bottom: 1px solid var(--alias-color-border-default);
+  padding-bottom: var(--alias-spacing-element-gap);
+}
+
+.treatmentsTitle {
+  font-family: var(--alias-typography-h2-family);
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: var(--alias-typography-h2-size);
+  color: var(--alias-color-text-primary);
+  line-height: var(--alias-typography-h2-line-height);
+}
+
+/* -----------------------------------------------------------------------
+   Grid — strict 2-col desktop, 1-col mobile
+   ----------------------------------------------------------------------- */
+
+.grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--alias-spacing-card-gap);
+}
+
+@media (min-width: 640px) {
+  .grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* -----------------------------------------------------------------------
+   Treatment card — flat, no decorative borders
+   ----------------------------------------------------------------------- */
+
+.card {
+  display: flex;
+  flex-direction: column;
+  background: var(--alias-color-bg-primary);
+  border: 1px solid var(--alias-color-border-default);
+  transition: transform 250ms ease-in-out, box-shadow 250ms ease-in-out;
+}
+
+.card:hover {
+  transform: scale(1.02);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+/* Card image — 3:2 aspect, shared baseline across grid */
+.cardImage {
+  aspect-ratio: 3 / 2;
+  overflow: hidden;
+}
+
+.cardImage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Card body */
+.cardBody {
+  padding: var(--alias-spacing-text-gap);
+  display: flex;
+  flex-direction: column;
+  gap: var(--alias-spacing-icon-gap);
+  flex: 1;
+}
+
+.cardName {
+  font-family: var(--alias-typography-h3-family);
+  font-weight: var(--alias-typography-h3-weight);
+  font-size: var(--alias-typography-h3-size);
+  color: var(--alias-color-text-accent);
+  line-height: var(--alias-typography-h3-line-height);
+}
+
+.cardDesc {
+  font-family: var(--alias-typography-body-family);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-text-secondary);
+  line-height: var(--alias-typography-body-line-height);
+}
+
+/* Meta: price + duration — consistent alignment */
+.cardMeta {
+  display: flex;
+  align-items: baseline;
+  gap: var(--alias-spacing-element-gap);
+  margin-top: auto;
+  padding-top: var(--alias-spacing-icon-gap);
+}
+
+.cardPrice {
+  font-family: var(--alias-typography-h3-family);
+  font-weight: var(--alias-typography-h3-weight);
+  font-size: 1.125rem;
+  color: var(--alias-color-text-accent);
+}
+
+.cardDuration {
+  font-family: var(--alias-font-family-body);
+  font-size: 0.8125rem;
+  color: var(--alias-color-text-secondary);
+}
+
+/* CTA */
+.cardCta {
+  display: inline-block;
+  align-self: flex-start;
+  margin-top: var(--alias-spacing-icon-gap);
+  padding: 0.5rem 1.25rem;
+  background: var(--alias-color-bg-accent);
+  color: var(--alias-color-text-on-dark);
+  font-family: var(--alias-font-family-body);
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: 0.8125rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  transition: opacity 200ms ease-in-out;
+}
+
+.cardCta:hover {
+  opacity: 0.88;
+  text-decoration: none;
+}
+
+/* -----------------------------------------------------------------------
+   Back link
+   ----------------------------------------------------------------------- */
+
+.backRow {
+  max-width: var(--brand-grid-max-width);
+  margin: 0 auto;
+  padding: 0 var(--alias-spacing-section-x) var(--alias-spacing-section-y);
+}
+
+.backLink {
+  font-family: var(--alias-font-family-body);
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-text-accent);
+  text-decoration: none;
+}
+
+.backLink:hover {
+  text-decoration: underline;
+}

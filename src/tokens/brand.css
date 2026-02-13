@@ -1,0 +1,90 @@
+/* ==========================================================================
+   BRAND TOKENS (Primitives)
+   ==========================================================================
+   Raw design values extracted from the Figma file. These are the single
+   source of truth. They should NEVER be consumed directly by components —
+   always reference them through alias tokens.
+
+   Naming: --brand-{category}-{name}
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------
+     Colors
+     ------------------------------------------------------------------ */
+  --brand-color-burgundy-900: #6b0606;
+  --brand-color-bronze-600: #955d34;
+  --brand-color-tan-300: #dfbfa8;
+  --brand-color-cream-100: #f3e2d5;
+  --brand-color-white: #ffffff;
+  --brand-color-black: #000000;
+
+  /* ------------------------------------------------------------------
+     Font Families
+     ------------------------------------------------------------------ */
+  --brand-font-family-display: "Imperial Script", cursive;
+  --brand-font-family-heading: "Abhaya Libre", serif;
+  --brand-font-family-body: "Inter", sans-serif;
+  --brand-font-family-caption: "Poppins", sans-serif;
+
+  /* ------------------------------------------------------------------
+     Font Sizes
+     ------------------------------------------------------------------ */
+  --brand-font-size-2xs: 0.46rem;   /* ~7.375px */
+  --brand-font-size-sm: 1rem;       /* 16px     */
+  --brand-font-size-md: 1.25rem;    /* 20px     */
+  --brand-font-size-lg: 1.75rem;    /* 28px     */
+  --brand-font-size-xl: 3.125rem;   /* 50px     */
+  --brand-font-size-2xl: 6.25rem;   /* 100px    */
+
+  /* ------------------------------------------------------------------
+     Font Weights
+     ------------------------------------------------------------------ */
+  --brand-font-weight-regular: 400;
+  --brand-font-weight-medium: 500;
+  --brand-font-weight-bold: 700;
+
+  /* ------------------------------------------------------------------
+     Line Heights
+     ------------------------------------------------------------------ */
+  --brand-line-height-tight: 1.1;     /* headings, display */
+  --brand-line-height-snug: 1.18;     /* heading-1 (~59/50) */
+  --brand-line-height-normal: 1.21;   /* display logo (121/100) */
+  --brand-line-height-relaxed: 1.43;  /* body text (~19/16, 40/28) */
+  --brand-line-height-caption: 1.5;   /* small text (~11/7.4) */
+
+  /* ------------------------------------------------------------------
+     Spacing Scale
+     ------------------------------------------------------------------ */
+  --brand-spacing-1: 0.625rem;   /* 10px  */
+  --brand-spacing-2: 0.75rem;    /* 12px  */
+  --brand-spacing-3: 1rem;       /* 16px  */
+  --brand-spacing-4: 1.25rem;    /* 20px  */
+  --brand-spacing-5: 1.5rem;     /* 24px  */
+  --brand-spacing-6: 1.75rem;    /* 28px  */
+  --brand-spacing-7: 2.5rem;     /* 40px  */
+  --brand-spacing-8: 3.75rem;    /* 60px  */
+  --brand-spacing-9: 4.5rem;     /* 72px  */
+  --brand-spacing-10: 5rem;      /* 80px  */
+  --brand-spacing-11: 7.5rem;    /* 120px */
+
+  /* ------------------------------------------------------------------
+     Border / Stroke
+     ------------------------------------------------------------------ */
+  --brand-border-width-sm: 1px;
+  --brand-border-width-md: 2px;
+  --brand-border-width-lg: 10px;
+
+  /* ------------------------------------------------------------------
+     Shadows
+     ------------------------------------------------------------------ */
+  --brand-shadow-sm: 0 6px 10px rgba(223, 191, 168, 0.1);
+
+  /* ------------------------------------------------------------------
+     Layout
+     ------------------------------------------------------------------ */
+  --brand-grid-columns: 12;
+  --brand-grid-gutter: 1.5rem;    /* 24px  */
+  --brand-grid-margin: 4.5rem;    /* 72px  */
+  --brand-grid-max-width: 90rem;  /* 1440px */
+}

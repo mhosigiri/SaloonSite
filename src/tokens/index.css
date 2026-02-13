@@ -1,0 +1,10 @@
+/* ==========================================================================
+   Design Token Cascade
+   ==========================================================================
+   Import order matters: brand → alias → mapped.
+   Each layer references the one above it via var().
+   ========================================================================== */
+
+@import "./brand.css";
+@import "./alias.css";
+@import "./mapped.css";

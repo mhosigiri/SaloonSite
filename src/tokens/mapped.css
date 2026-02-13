@@ -1,0 +1,174 @@
+/* ==========================================================================
+   MAPPED TOKENS (Component-Level)
+   ==========================================================================
+   Binds alias tokens to specific component surfaces. These are the tokens
+   that React components will consume directly. Each component section
+   provides a complete contract of every variable that component needs.
+
+   Naming: --{component}-{property}
+   ========================================================================== */
+
+:root {
+  /* ====================================================================
+     Banner
+     ==================================================================== */
+  --banner-bg: var(--alias-color-bg-accent);
+  --banner-color: var(--alias-color-text-on-dark);
+  --banner-font-family: var(--alias-typography-body-medium-family);
+  --banner-font-weight: var(--alias-typography-body-medium-weight);
+  --banner-font-size: var(--alias-typography-body-medium-size);
+  --banner-line-height: var(--alias-typography-body-medium-line-height);
+  --banner-text-transform: uppercase;
+  --banner-letter-spacing: 0;
+  --banner-padding-x: var(--alias-spacing-inline-xs);
+  --banner-padding-y: var(--alias-spacing-inline-xs);
+  --banner-icon-color: var(--alias-color-icon-on-dark);
+
+  /* ====================================================================
+     Header
+     ==================================================================== */
+  --header-bg: var(--alias-color-bg-primary);
+  --header-padding-x: var(--alias-spacing-section-x);
+  --header-padding-y: var(--alias-spacing-text-gap);
+  --header-icon-color: var(--alias-color-icon-default);
+  --header-nav-font-family: var(--alias-typography-body-medium-family);
+  --header-nav-font-weight: var(--alias-typography-body-medium-weight);
+  --header-nav-font-size: var(--alias-typography-body-medium-size);
+  --header-nav-color: var(--alias-color-text-primary);
+  --header-nav-gap: 0.875rem; /* 14px — specific to nav item spacing */
+  --header-social-gap: var(--alias-spacing-icon-gap);
+
+  /* ====================================================================
+     Logo
+     ==================================================================== */
+  --logo-font-family: var(--alias-typography-display-family);
+  --logo-font-weight: var(--alias-typography-display-weight);
+  --logo-font-size: var(--alias-typography-display-size);
+  --logo-line-height: var(--alias-typography-display-line-height);
+  --logo-color: var(--alias-color-text-accent);
+
+  /* ====================================================================
+     Section (generic page section wrapper)
+     ==================================================================== */
+  --section-bg: var(--alias-color-bg-primary);
+  --section-bg-alt: var(--alias-color-bg-secondary);
+  --section-padding-x: var(--alias-spacing-section-x);
+  --section-padding-y: var(--alias-spacing-section-y);
+  --section-content-gap: var(--alias-spacing-content-gap);
+
+  --section-heading-font-family: var(--alias-typography-h1-family);
+  --section-heading-font-weight: var(--alias-typography-h1-weight);
+  --section-heading-font-size: var(--alias-typography-h1-size);
+  --section-heading-line-height: var(--alias-typography-h1-line-height);
+  --section-heading-color: var(--alias-color-text-accent);
+
+  --section-subheading-font-family: var(--alias-typography-h2-family);
+  --section-subheading-font-weight: var(--alias-typography-h2-weight);
+  --section-subheading-font-size: var(--alias-typography-h2-size);
+  --section-subheading-line-height: var(--alias-typography-h2-line-height);
+  --section-subheading-color: var(--alias-color-text-primary);
+
+  --section-body-font-family: var(--alias-typography-body-family);
+  --section-body-font-weight: var(--alias-typography-body-weight);
+  --section-body-font-size: var(--alias-typography-body-size);
+  --section-body-line-height: var(--alias-typography-body-line-height);
+  --section-body-color: var(--alias-color-text-secondary);
+
+  --section-text-gap: var(--alias-spacing-text-gap);
+
+  /* ====================================================================
+     Card (product / shop cards)
+     ==================================================================== */
+  --card-bg: var(--alias-color-bg-primary);
+  --card-shadow: var(--alias-shadow-card);
+  --card-border-color: var(--alias-color-border-accent);
+  --card-border-width: var(--alias-border-width-decorative);
+  --card-gap: var(--alias-spacing-card-gap);
+  --card-padding: var(--alias-spacing-card-gap);
+
+  --card-title-font-family: var(--alias-typography-h3-family);
+  --card-title-font-weight: var(--alias-typography-h3-weight);
+  --card-title-font-size: var(--alias-typography-h3-size);
+  --card-title-line-height: var(--alias-typography-h3-line-height);
+  --card-title-color: var(--alias-color-text-accent);
+
+  --card-body-font-family: var(--alias-typography-body-family);
+  --card-body-font-weight: var(--alias-typography-body-weight);
+  --card-body-font-size: var(--alias-typography-body-size);
+  --card-body-line-height: var(--alias-typography-body-line-height);
+  --card-body-color: var(--alias-color-text-secondary);
+
+  /* ====================================================================
+     Price List
+     ==================================================================== */
+  --price-list-border-color: var(--alias-color-border-accent);
+  --price-list-border-width: var(--alias-border-width-decorative);
+  --price-list-gap: var(--alias-spacing-card-gap);
+
+  --price-list-heading-font-family: var(--alias-typography-h1-family);
+  --price-list-heading-font-weight: var(--alias-typography-h1-weight);
+  --price-list-heading-font-size: var(--alias-typography-h1-size);
+  --price-list-heading-line-height: var(--alias-typography-h1-line-height);
+  --price-list-heading-color: var(--alias-color-text-accent);
+
+  --price-list-item-font-family: var(--alias-typography-body-family);
+  --price-list-item-font-weight: var(--alias-typography-body-weight);
+  --price-list-item-font-size: var(--alias-typography-body-size);
+  --price-list-item-color: var(--alias-color-text-secondary);
+  --price-list-link-color: var(--alias-color-text-link);
+
+  /* ====================================================================
+     Testimonial
+     ==================================================================== */
+  --testimonial-bg: var(--alias-color-bg-secondary);
+  --testimonial-card-bg: var(--alias-color-bg-primary);
+  --testimonial-card-shadow: var(--alias-shadow-card);
+  --testimonial-card-border-color: var(--alias-color-border-accent);
+  --testimonial-card-border-width: var(--alias-border-width-decorative);
+  --testimonial-quote-color: var(--alias-color-text-accent);
+  --testimonial-body-color: var(--alias-color-text-secondary);
+  --testimonial-body-font-family: var(--alias-typography-body-family);
+  --testimonial-body-font-size: var(--alias-typography-body-size);
+  --testimonial-author-font-family: var(--alias-typography-h3-family);
+  --testimonial-author-font-weight: var(--alias-typography-h3-weight);
+  --testimonial-author-font-size: var(--alias-typography-h3-size);
+
+  /* ====================================================================
+     CTA Button
+     ==================================================================== */
+  --cta-bg: var(--alias-color-bg-accent);
+  --cta-color: var(--alias-color-text-on-dark);
+  --cta-font-family: var(--alias-typography-body-medium-family);
+  --cta-font-weight: var(--alias-typography-body-medium-weight);
+  --cta-font-size: var(--alias-typography-body-medium-size);
+  --cta-line-height: var(--alias-typography-body-medium-line-height);
+  --cta-text-transform: uppercase;
+  --cta-padding-x: var(--alias-spacing-card-gap);
+  --cta-padding-y: var(--alias-spacing-icon-gap);
+
+  /* ====================================================================
+     Footer
+     ==================================================================== */
+  --footer-bg: var(--alias-color-bg-footer);
+  --footer-padding-x: var(--alias-spacing-section-x);
+  --footer-padding-top: var(--brand-spacing-10);
+  --footer-padding-bottom: var(--alias-spacing-text-gap);
+
+  --footer-heading-font-family: var(--alias-typography-display-family);
+  --footer-heading-font-weight: var(--alias-typography-display-weight);
+  --footer-heading-color: var(--alias-color-text-accent);
+
+  --footer-body-font-family: var(--alias-typography-body-family);
+  --footer-body-font-size: var(--alias-typography-body-size);
+  --footer-body-color: var(--alias-color-text-secondary);
+
+  --footer-icon-color: var(--alias-color-icon-default);
+  --footer-muted-color: var(--alias-color-text-on-dark-muted);
+  --footer-gap: var(--alias-spacing-element-gap);
+
+  /* ====================================================================
+     Instagram Grid
+     ==================================================================== */
+  --instagram-gap: 0;
+  --instagram-item-size: 18rem; /* 288px */
+}

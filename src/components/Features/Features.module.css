@@ -1,0 +1,97 @@
+.section {
+  background: var(--section-bg);
+}
+
+/* Video banner */
+.videoBanner {
+  position: relative;
+  height: 28rem;
+  overflow: hidden;
+}
+
+.videoImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.videoOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(107, 6, 6, 0.3) 0%,
+    rgba(107, 6, 6, 0.6) 100%
+  );
+}
+
+.videoContent {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--alias-spacing-section-x);
+}
+
+.videoEyebrow {
+  font-family: var(--alias-font-family-body);
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: var(--alias-typography-body-size);
+  color: rgba(255, 255, 255, 0.7);
+  text-transform: uppercase;
+  letter-spacing: 0.2em;
+  margin-bottom: var(--alias-spacing-icon-gap);
+}
+
+.videoTitle {
+  font-family: var(--alias-typography-h1-family);
+  font-weight: var(--alias-typography-h1-weight);
+  font-size: clamp(2rem, 5vw, var(--alias-typography-h1-size));
+  line-height: var(--alias-typography-h1-line-height);
+  color: var(--brand-color-white);
+}
+
+/* Feature strip */
+.featureStrip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 0;
+  background: var(--alias-color-bg-secondary);
+}
+
+.feature {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  padding: var(--section-padding-y) var(--alias-spacing-card-gap);
+  gap: var(--alias-spacing-element-gap);
+  border-right: 1px solid var(--alias-color-border-default);
+}
+
+.feature:last-child {
+  border-right: none;
+}
+
+.featureIcon {
+  font-size: 2rem;
+  color: var(--alias-color-icon-default);
+}
+
+.featureTitle {
+  font-family: var(--alias-typography-h3-family);
+  font-weight: var(--alias-typography-h3-weight);
+  font-size: var(--alias-typography-h3-size);
+  color: var(--alias-color-text-accent);
+}
+
+.featureDesc {
+  font-family: var(--alias-typography-body-family);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-text-secondary);
+  line-height: var(--alias-typography-body-line-height);
+  max-width: 18rem;
+}

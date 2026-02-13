@@ -1,0 +1,26 @@
+.banner {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--alias-spacing-inline-xs);
+  background: var(--banner-bg);
+  color: var(--banner-color);
+  font-family: var(--banner-font-family);
+  font-weight: var(--banner-font-weight);
+  font-size: var(--banner-font-size);
+  line-height: var(--banner-line-height);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: var(--banner-padding-y) var(--banner-padding-x);
+  text-align: center;
+  min-height: 2.5rem;
+}
+
+.icon {
+  opacity: 0.6;
+  font-size: 0.75em;
+}
+
+.text {
+  white-space: nowrap;
+}

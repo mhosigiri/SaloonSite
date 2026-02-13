@@ -1,0 +1,110 @@
+.section {
+  padding: var(--section-padding-y) var(--section-padding-x);
+  background: var(--section-bg);
+  max-width: var(--brand-grid-max-width);
+  margin: 0 auto;
+}
+
+.header {
+  text-align: center;
+  margin-bottom: var(--section-content-gap);
+}
+
+.eyebrow {
+  font-family: var(--alias-font-family-body);
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-icon-default);
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  margin-bottom: var(--alias-spacing-icon-gap);
+}
+
+.heading {
+  font-family: var(--section-heading-font-family);
+  font-weight: var(--section-heading-font-weight);
+  font-size: var(--section-heading-font-size);
+  line-height: var(--section-heading-line-height);
+  color: var(--section-heading-color);
+}
+
+/* Card Grid */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(18rem, 1fr));
+  gap: var(--card-gap);
+}
+
+/* Card */
+.card {
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+  background: var(--card-bg);
+  box-shadow: var(--card-shadow);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 32px rgba(223, 191, 168, 0.25);
+}
+
+.imageWrap {
+  position: relative;
+  height: 14rem;
+  overflow: hidden;
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s;
+}
+
+.card:hover .image {
+  transform: scale(1.05);
+}
+
+.imageOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.35), transparent);
+}
+
+.cardContent {
+  padding: var(--card-padding);
+  display: flex;
+  flex-direction: column;
+  gap: var(--alias-spacing-icon-gap);
+}
+
+.cardTitle {
+  font-family: var(--card-title-font-family);
+  font-weight: var(--card-title-font-weight);
+  font-size: 1.5rem;
+  color: var(--card-title-color);
+}
+
+.cardDesc {
+  font-family: var(--card-body-font-family);
+  font-size: var(--card-body-font-size);
+  color: var(--card-body-color);
+  line-height: var(--card-body-line-height);
+}
+
+.cardLink {
+  font-family: var(--alias-font-family-body);
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: var(--alias-typography-body-size);
+  color: var(--alias-color-text-accent);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  transition: gap 0.2s;
+}
+
+.cardLink:hover {
+  text-decoration: underline;
+}

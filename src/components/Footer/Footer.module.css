@@ -1,0 +1,131 @@
+.footer {
+  background: var(--footer-bg);
+  color: var(--alias-color-text-primary);
+}
+
+.inner {
+  display: grid;
+  grid-template-columns: 1.5fr 1fr 1fr;
+  gap: var(--alias-spacing-content-gap);
+  max-width: var(--brand-grid-max-width);
+  margin: 0 auto;
+  padding: var(--footer-padding-top) var(--footer-padding-x)
+    var(--alias-spacing-content-gap);
+}
+
+@media (max-width: 768px) {
+  .inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+}
+
+/* Brand column */
+.brand {
+  display: flex;
+  flex-direction: column;
+  gap: var(--footer-gap);
+}
+
+.logo {
+  font-family: var(--footer-heading-font-family);
+  font-weight: var(--footer-heading-font-weight);
+  font-size: 2.5rem;
+  color: var(--footer-heading-color);
+}
+
+.tagline {
+  font-family: var(--footer-body-font-family);
+  font-size: var(--footer-body-font-size);
+  color: var(--footer-body-color);
+  line-height: var(--alias-typography-body-line-height);
+  max-width: 28rem;
+}
+
+.socialIcons {
+  display: flex;
+  gap: var(--alias-spacing-icon-gap);
+}
+
+@media (max-width: 768px) {
+  .socialIcons {
+    justify-content: center;
+  }
+}
+
+.socialIcons a {
+  color: var(--footer-icon-color);
+  transition: opacity 0.2s;
+}
+
+.socialIcons a:hover {
+  opacity: 0.7;
+}
+
+/* Contact column */
+.contactCol,
+.hoursCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--alias-spacing-icon-gap);
+}
+
+.colTitle {
+  font-family: var(--alias-typography-h3-family);
+  font-weight: var(--alias-typography-h3-weight);
+  font-size: var(--alias-typography-h3-size);
+  color: var(--alias-color-text-accent);
+  margin-bottom: 0.25rem;
+}
+
+.address {
+  font-style: normal;
+  font-family: var(--footer-body-font-family);
+  font-size: var(--footer-body-font-size);
+  color: var(--alias-color-text-primary);
+  line-height: 1.5;
+}
+
+.phone,
+.email {
+  font-family: var(--footer-body-font-family);
+  font-size: var(--footer-body-font-size);
+  color: var(--alias-color-text-accent);
+  text-decoration: none;
+}
+
+.phone:hover,
+.email:hover {
+  text-decoration: underline;
+}
+
+/* Hours */
+.hourRow {
+  display: flex;
+  flex-direction: column;
+  gap: 0.125rem;
+}
+
+.hourDays {
+  font-weight: var(--alias-typography-body-medium-weight);
+  font-size: var(--footer-body-font-size);
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.hourTime {
+  font-size: var(--footer-body-font-size);
+  color: var(--footer-body-color);
+}
+
+/* Bottom bar */
+.bottom {
+  border-top: 1px solid rgba(0, 0, 0, 0.1);
+  max-width: var(--brand-grid-max-width);
+  margin: 0 auto;
+  padding: var(--footer-padding-bottom) var(--footer-padding-x);
+  display: flex;
+  justify-content: center;
+  font-size: 0.875rem;
+  color: var(--footer-muted-color);
+}

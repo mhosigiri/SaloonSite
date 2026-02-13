@@ -1,0 +1,83 @@
+/* ==========================================================================
+   Global Reset & Base Styles
+   ==========================================================================
+   Loads the full design token cascade, then applies sensible defaults
+   derived from the token system.
+   ========================================================================== */
+
+/* Token cascade: brand → alias → mapped */
+@import "./tokens/index.css";
+
+/* Google Fonts — the four families used in the design */
+@import url("https://fonts.googleapis.com/css2?family=Abhaya+Libre:wght@400;500;700&family=Imperial+Script&family=Inter:wght@400;500;700&family=Poppins:wght@400;500;700&display=swap");
+
+/* --- Reset --------------------------------------------------------------- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- Base ---------------------------------------------------------------- */
+html {
+  font-size: 16px; /* 1rem baseline */
+  scroll-behavior: smooth;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  font-family: var(--alias-font-family-body);
+  font-weight: var(--alias-typography-body-weight);
+  font-size: var(--alias-typography-body-size);
+  line-height: var(--alias-typography-body-line-height);
+  color: var(--alias-color-text-primary);
+  background-color: var(--alias-color-bg-page);
+}
+
+img,
+picture,
+video,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: var(--alias-color-text-link);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+h1,
+h2,
+h3 {
+  color: var(--alias-color-text-accent);
+}
+
+h1 {
+  font-family: var(--alias-typography-h1-family);
+  font-weight: var(--alias-typography-h1-weight);
+  font-size: var(--alias-typography-h1-size);
+  line-height: var(--alias-typography-h1-line-height);
+}
+
+h2 {
+  font-family: var(--alias-typography-h2-family);
+  font-weight: var(--alias-typography-h2-weight);
+  font-size: var(--alias-typography-h2-size);
+  line-height: var(--alias-typography-h2-line-height);
+}
+
+h3 {
+  font-family: var(--alias-typography-h3-family);
+  font-weight: var(--alias-typography-h3-weight);
+  font-size: var(--alias-typography-h3-size);
+  line-height: var(--alias-typography-h3-line-height);
+}

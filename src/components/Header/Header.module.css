@@ -1,0 +1,92 @@
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--header-padding-y) var(--header-padding-x);
+  background: var(--header-bg);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.95);
+}
+
+.social {
+  display: flex;
+  gap: var(--header-social-gap);
+}
+
+.social a {
+  color: var(--header-icon-color);
+  transition: opacity 0.2s;
+}
+
+.social a:hover {
+  opacity: 0.7;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: var(--header-nav-gap);
+}
+
+.navLink {
+  font-family: var(--header-nav-font-family);
+  font-weight: var(--header-nav-font-weight);
+  font-size: var(--header-nav-font-size);
+  color: var(--header-nav-color);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  padding: 0.5rem 0.75rem;
+  border-radius: 0.25rem;
+  transition: background 0.2s, color 0.2s;
+}
+
+.navLink:hover {
+  background: var(--alias-color-bg-secondary);
+  color: var(--alias-color-text-accent);
+  text-decoration: none;
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+}
+
+.bookBtn {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--cta-padding-y) var(--cta-padding-x);
+  background: var(--cta-bg);
+  color: var(--cta-color);
+  font-family: var(--cta-font-family);
+  font-weight: var(--cta-font-weight);
+  font-size: var(--cta-font-size);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  text-decoration: none;
+  border: none;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.bookBtn:hover {
+  opacity: 0.9;
+  text-decoration: none;
+}
+
+/* Logo brand */
+.logoBrand {
+  text-align: center;
+  padding: var(--alias-spacing-content-gap) 0;
+}
+
+.logoText {
+  font-family: var(--logo-font-family);
+  font-weight: var(--logo-font-weight);
+  font-size: clamp(3rem, 6vw, var(--logo-font-size));
+  line-height: var(--logo-line-height);
+  color: var(--logo-color);
+}

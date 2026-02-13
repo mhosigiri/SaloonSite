@@ -1,0 +1,138 @@
+/* ==========================================================================
+   ALIAS TOKENS (Semantic)
+   ==========================================================================
+   Purpose-driven references to brand primitives. Each token describes
+   *what it's for*, not what it looks like. Components should prefer alias
+   tokens over brand primitives.
+
+   Naming: --alias-{category}-{context}-{variant}
+   ========================================================================== */
+
+:root {
+  /* ------------------------------------------------------------------
+     Text Colors
+     ------------------------------------------------------------------ */
+  --alias-color-text-primary: var(--brand-color-black);
+  --alias-color-text-secondary: color-mix(
+    in srgb,
+    var(--brand-color-black) 50%,
+    transparent
+  );
+  --alias-color-text-accent: var(--brand-color-burgundy-900);
+  --alias-color-text-link: var(--brand-color-burgundy-900);
+  --alias-color-text-on-dark: var(--brand-color-white);
+  --alias-color-text-on-dark-muted: color-mix(
+    in srgb,
+    var(--brand-color-white) 50%,
+    transparent
+  );
+
+  /* ------------------------------------------------------------------
+     Background Colors
+     ------------------------------------------------------------------ */
+  --alias-color-bg-primary: var(--brand-color-white);
+  --alias-color-bg-secondary: var(--brand-color-cream-100);
+  --alias-color-bg-accent: var(--brand-color-burgundy-900);
+  --alias-color-bg-footer: var(--brand-color-tan-300);
+  --alias-color-bg-page: var(--brand-color-white);
+
+  /* ------------------------------------------------------------------
+     Icon Colors
+     ------------------------------------------------------------------ */
+  --alias-color-icon-default: var(--brand-color-bronze-600);
+  --alias-color-icon-accent: var(--brand-color-burgundy-900);
+  --alias-color-icon-on-dark: var(--brand-color-white);
+
+  /* ------------------------------------------------------------------
+     Border Colors
+     ------------------------------------------------------------------ */
+  --alias-color-border-default: var(--brand-color-tan-300);
+  --alias-color-border-accent: var(--brand-color-tan-300);
+
+  /* ------------------------------------------------------------------
+     Typography — Font Families
+     ------------------------------------------------------------------ */
+  --alias-font-family-display: var(--brand-font-family-display);
+  --alias-font-family-heading: var(--brand-font-family-heading);
+  --alias-font-family-body: var(--brand-font-family-body);
+  --alias-font-family-caption: var(--brand-font-family-caption);
+
+  /* ------------------------------------------------------------------
+     Typography — Display
+     ------------------------------------------------------------------ */
+  --alias-typography-display-family: var(--brand-font-family-display);
+  --alias-typography-display-weight: var(--brand-font-weight-regular);
+  --alias-typography-display-size: var(--brand-font-size-2xl);
+  --alias-typography-display-line-height: var(--brand-line-height-normal);
+
+  /* ------------------------------------------------------------------
+     Typography — Heading 1
+     ------------------------------------------------------------------ */
+  --alias-typography-h1-family: var(--brand-font-family-heading);
+  --alias-typography-h1-weight: var(--brand-font-weight-bold);
+  --alias-typography-h1-size: var(--brand-font-size-xl);
+  --alias-typography-h1-line-height: var(--brand-line-height-snug);
+
+  /* ------------------------------------------------------------------
+     Typography — Heading 2
+     ------------------------------------------------------------------ */
+  --alias-typography-h2-family: var(--brand-font-family-body);
+  --alias-typography-h2-weight: var(--brand-font-weight-regular);
+  --alias-typography-h2-size: var(--brand-font-size-lg);
+  --alias-typography-h2-line-height: var(--brand-line-height-relaxed);
+
+  /* ------------------------------------------------------------------
+     Typography — Heading 3
+     ------------------------------------------------------------------ */
+  --alias-typography-h3-family: var(--brand-font-family-heading);
+  --alias-typography-h3-weight: var(--brand-font-weight-medium);
+  --alias-typography-h3-size: var(--brand-font-size-md);
+  --alias-typography-h3-line-height: var(--brand-line-height-tight);
+
+  /* ------------------------------------------------------------------
+     Typography — Body
+     ------------------------------------------------------------------ */
+  --alias-typography-body-family: var(--brand-font-family-body);
+  --alias-typography-body-weight: var(--brand-font-weight-regular);
+  --alias-typography-body-size: var(--brand-font-size-sm);
+  --alias-typography-body-line-height: var(--brand-line-height-relaxed);
+
+  /* ------------------------------------------------------------------
+     Typography — Body Medium
+     ------------------------------------------------------------------ */
+  --alias-typography-body-medium-family: var(--brand-font-family-body);
+  --alias-typography-body-medium-weight: var(--brand-font-weight-medium);
+  --alias-typography-body-medium-size: var(--brand-font-size-sm);
+  --alias-typography-body-medium-line-height: var(--brand-line-height-relaxed);
+
+  /* ------------------------------------------------------------------
+     Typography — Caption
+     ------------------------------------------------------------------ */
+  --alias-typography-caption-family: var(--brand-font-family-caption);
+  --alias-typography-caption-weight: var(--brand-font-weight-regular);
+  --alias-typography-caption-size: var(--brand-font-size-2xs);
+  --alias-typography-caption-line-height: var(--brand-line-height-caption);
+
+  /* ------------------------------------------------------------------
+     Spacing — Semantic
+     ------------------------------------------------------------------ */
+  --alias-spacing-section-x: var(--brand-spacing-9);         /* 72px  */
+  --alias-spacing-section-y: var(--brand-spacing-8);          /* 60px  */
+  --alias-spacing-content-gap: var(--brand-spacing-7);        /* 40px  */
+  --alias-spacing-card-gap: var(--brand-spacing-5);           /* 24px  */
+  --alias-spacing-text-gap: var(--brand-spacing-4);           /* 20px  */
+  --alias-spacing-element-gap: var(--brand-spacing-3);        /* 16px  */
+  --alias-spacing-icon-gap: var(--brand-spacing-2);           /* 12px  */
+  --alias-spacing-inline-xs: var(--brand-spacing-1);          /* 10px  */
+
+  /* ------------------------------------------------------------------
+     Effects — Semantic
+     ------------------------------------------------------------------ */
+  --alias-shadow-card: var(--brand-shadow-sm);
+
+  /* ------------------------------------------------------------------
+     Border — Semantic
+     ------------------------------------------------------------------ */
+  --alias-border-width-default: var(--brand-border-width-sm);
+  --alias-border-width-decorative: var(--brand-border-width-lg);
+}
