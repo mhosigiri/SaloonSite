@@ -1,3 +1,4 @@
+import { useState, useCallback } from "react";
 import { Link, useLocation } from "react-router-dom";
 import styles from "./Header.module.css";
 import { brand, social } from "../../data/site";
@@ -12,6 +13,9 @@ const navLinks = [
 export default function Header() {
   const location = useLocation();
   const isHome = location.pathname === "/";
+  const [menuOpen, setMenuOpen] = useState(false);
+
+  const closeMenu = useCallback(() => setMenuOpen(false), []);
 
   return (
     <header className={styles.header}>
@@ -28,22 +32,15 @@ export default function Header() {
         </a>
       </div>
 
+      {/* Desktop nav */}
       <nav className={styles.nav}>
         {navLinks.map((link) =>
           isHome ? (
-            <a
-              key={link.label}
-              href={link.hash}
-              className={styles.navLink}
-            >
+            <a key={link.label} href={link.hash} className={styles.navLink}>
               {link.label}
             </a>
           ) : (
-            <Link
-              key={link.label}
-              to={`/${link.hash}`}
-              className={styles.navLink}
-            >
+            <Link key={link.label} to={`/${link.hash}`} className={styles.navLink}>
               {link.label}
             </Link>
           )
@@ -60,6 +57,57 @@ export default function Header() {
             Book Now
           </Link>
         )}
+      </div>
+
+      {/* Mobile hamburger button */}
+      <button
+        className={`${styles.burger} ${menuOpen ? styles.burgerOpen : ""}`}
+        onClick={() => setMenuOpen((prev) => !prev)}
+        aria-label={menuOpen ? "Close menu" : "Open menu"}
+        aria-expanded={menuOpen}
+      >
+        <span className={styles.burgerLine} />
+        <span className={styles.burgerLine} />
+        <span className={styles.burgerLine} />
+      </button>
+
+      {/* Mobile drawer */}
+      {menuOpen && <div className={styles.backdrop} onClick={closeMenu} />}
+      <div className={`${styles.drawer} ${menuOpen ? styles.drawerOpen : ""}`}>
+        <nav className={styles.drawerNav}>
+          {navLinks.map((link) =>
+            isHome ? (
+              <a
+                key={link.label}
+                href={link.hash}
+                className={styles.drawerLink}
+                onClick={closeMenu}
+              >
+                {link.label}
+              </a>
+            ) : (
+              <Link
+                key={link.label}
+                to={`/${link.hash}`}
+                className={styles.drawerLink}
+                onClick={closeMenu}
+              >
+                {link.label}
+              </Link>
+            )
+          )}
+        </nav>
+        <div className={styles.drawerActions}>
+          {isHome ? (
+            <a href="#contact" className={styles.bookBtn} onClick={closeMenu}>
+              Book Now
+            </a>
+          ) : (
+            <Link to="/#contact" className={styles.bookBtn} onClick={closeMenu}>
+              Book Now
+            </Link>
+          )}
+        </div>
       </div>
     </header>
   );
